@@ -5,15 +5,14 @@
   --purple: #791EB4;
   --green: #30d424;
   --darkgreen: #18980f;
-  --secondary-purple: #18980f;
-  --sig-gradient: linear-gradient(90deg, rgba(121, 30, 180, 1) 0%, rgba(202, 5, 77, 1) 100%);
+  --sig-gradient: linear-gradient(90deg, rgb(27, 113, 28) 0%, rgb(23, 230, 8) 100%);
   --testingcloudflarecssupdate: "please ignore this";
 }
 
 body {
   background: var(--black);
   color: var(--white);
-  font-family: "Cascadia Code", "Courier New", monospace;
+  font-family: "B612", "Courier New", monospace;
   font-size: 16px;
 }
 

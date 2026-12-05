@@ -170,6 +170,7 @@ def makehtmlfile(infile:Path):
     pagestring = addHashMarkToHTML(pagestring)
     if DEBUG:
         print("[DEBUG]: attempting to save file")
+        print(infile)
     try:
         path = yaml['path']
         if root == "":

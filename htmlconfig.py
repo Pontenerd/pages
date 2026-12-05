@@ -26,53 +26,51 @@ HEADERS = """
     <title>Olive's gay website</title>
     <link rel="stylesheet" href="/style.css"/>
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=B612:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 """
 
 TOPBAR = """
     <div id="nav">
       <a href="/" class="blue spacedLink">home</a>
       <span>/</span>
-      <a href="/projects" class="pink spacedLink">projects</a>
+      <a href="/projects" class="darkgreen spacedLink">projects</a>
       <span>/</span>
       <a href="/gallery" class="green spacedLink">gallery</a>
       <span>/</span>
-      <a href="/blog" class="darkgreen spacedLink">darkgreen</a>
+      <a href="/blog" class="darkgreen spacedLink">blog</a>
       <span>/</span>
-      <a href="/meta" class="white spacedLink">about</a>
+      <a href="/contact me" class="green spacedLink">contact me</a>
+            <span>/</span>
+      <a href="/meta" class="green spacedLink">about</a>
+      
     </div>
 """
-FOOTER = ""
-# FOOTER = """
-    # <div id="foot" class="monospaced">
-        # <div>
-            # roseis.gay 🏳️‍⚧️🏳️‍🌈 <br>
-            # <a class="coverLink" href="mailto:hello@roseis.gay">hello@roseis.gay</a><br>
-            # rose / bellatrix © mmxxv
-        # </div>
-# 
-        # <div>
-            # navigation<br>
-            # <a href="/"> home</a><br>
-            # <a href="/projects"> projects</a><br>
-            # <a href="/meta"> meta/about</a><br>
-        # </div>
-# 
-        # <div>
-            # other<br>
-            # <a href="/other/styleguide"> styleguide</a><br>
-            # <a href="/railmap"> railmap</a><br>
-            # <a href="/feed.xml">rss feed</a><br>
-        # </div>
-        # <div>
-            # <a href=https://frogofthemonth.carrd.co aria-label="frog of the month">
-            # <img src=https://i.imgur.com/FoJSh5v.gif alt="frog of the month button" loading=lazy width=126 height=92>
-            # </a>
-            # <a href=https://alyx.sh/posts/hrt-geocities-buttons/ aria-label="alyx.sh hrt neocities button">
-            # <img src=/assets/8831-estrogen.gif alt="powered by estrogen" loading=lazy width=88 height=31>
-            # </a>
-        # </div>
-        # </div>
-# """
+
+FOOTER = """
+    <div id="foot" class="monospaced">
+        <div>
+            oliveisa.dog 🏳️‍⚧️🏳️‍🌈 <br>
+            <a class="coverLink" href="mailto:owalters83@gmail.com">send me an email!</a>
+        </div>
+
+        
+
+        <div>
+            other<br>
+            <a href="/feed.xml">rss feed</a><br>
+        </div>
+        <div>
+            <a href=https://frogofthemonth.carrd.co aria-label="frog of the month">
+            <img src=https://i.imgur.com/FoJSh5v.gif alt="frog of the month button" loading=lazy width=126 height=92>
+            </a>
+            <a href=https://foxbot.gay><img src=https://foxbot.gay/buttons/foxbot.gif alt="foxbot.gay button/></a>
+            <img src=/assets/8831-estrogen.gif alt="powered by estrogen" loading=lazy width=88 height=31>
+            </a>
+        </div>
+        </div>
+"""
 RSS_PAGE_END = ""
 RSS_PAGE_HEADING = ""
 # RSS_PAGE_HEADING = """<?xml version="1.0" encoding="UTF-8"?>
