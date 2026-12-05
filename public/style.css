@@ -4,8 +4,8 @@
   --white: #CFCFCF;
   --purple: #791EB4;
   --green: #30d424;
-  --pink: #F2AFFD;
-  --secondary-purple: #EED5FF;
+  --darkgreen: #18980f;
+  --secondary-purple: #18980f;
   --sig-gradient: linear-gradient(90deg, rgba(121, 30, 180, 1) 0%, rgba(202, 5, 77, 1) 100%);
   --testingcloudflarecssupdate: "please ignore this";
 }
@@ -18,7 +18,7 @@ body {
 }
 
 h1 {
-  color: var(--pink);
+  color: var(--darkgreen);
   font-family: monospace;
   font-size: 32px;
 }
@@ -100,8 +100,8 @@ pre {
   color: var(--green);
 }
 
-.pink {
-  color: var(--pink);
+.darkgreen {
+  color: var(--darkgreen);
 }
 
 .black {
@@ -125,7 +125,7 @@ pre {
 }
 
 .pinkbackground {
-  background-color: var(--pink);
+  background-color: var(--darkgreen);
 }
 
 .bluebackground {

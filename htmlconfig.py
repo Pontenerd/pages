@@ -34,6 +34,10 @@ TOPBAR = """
       <span>/</span>
       <a href="/projects" class="pink spacedLink">projects</a>
       <span>/</span>
+      <a href="/gallery" class="green spacedLink">gallery</a>
+      <span>/</span>
+      <a href="/blog" class="darkgreen spacedLink">darkgreen</a>
+      <span>/</span>
       <a href="/meta" class="white spacedLink">about</a>
     </div>
 """
