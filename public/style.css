@@ -1,0 +1,235 @@
+:root {
+  --black: #121213;
+  --dark: #282A36;
+  --white: #CFCFCF;
+  --purple: #791EB4;
+  --green: #30d424;
+  --pink: #F2AFFD;
+  --secondary-purple: #EED5FF;
+  --sig-gradient: linear-gradient(90deg, rgba(121, 30, 180, 1) 0%, rgba(202, 5, 77, 1) 100%);
+  --testingcloudflarecssupdate: "please ignore this";
+}
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: "Cascadia Code", "Courier New", monospace;
+  font-size: 16px;
+}
+
+h1 {
+  color: var(--pink);
+  font-family: monospace;
+  font-size: 32px;
+}
+
+a {
+  text-decoration: none;
+  font-style: italic;
+  color: var(--green);
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 50vw;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+mark {
+  background: var(--sig-gradient);
+  padding: 2px;
+  color: var(--white);
+}
+
+footer>div {
+  padding: 10px;
+}
+
+table {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  width: 100vh;
+}
+
+td {
+  text-align: center;
+}
+
+code {
+  background: var(--dark);
+  overflow-wrap: break-word;
+}
+
+pre {
+  overflow-x: scroll;
+  overflow-y: visible;
+  scrollbar-width: none;
+  display: block;
+  padding: 10px;
+  max-width: 100%;
+  background: var(--dark);
+  border-radius: 15px;
+}
+
+::selection {
+  background-color: var(--secondary-purple);
+  color: var(--black);
+}
+
+.contentWrap {
+  padding-left: 25%;
+  padding-right: 25%;
+}
+
+.textWrap {
+  padding-left: 15%;
+  padding-right: 15%;
+}
+
+.purple {
+  color: var(--purple);
+}
+
+.green {
+  color: var(--green);
+}
+
+.pink {
+  color: var(--pink);
+}
+
+.black {
+  color: var(--black);
+}
+
+.white {
+  color: var(--white);
+}
+
+.whitebackground {
+  background-color: var(--white);
+}
+
+.blackbackground {
+  background-color: var(--black);
+}
+
+.darkbackground {
+  background-color: var(--dark);
+}
+
+.pinkbackground {
+  background-color: var(--pink);
+}
+
+.bluebackground {
+  background-color: var(--green);
+}
+
+.purplebackground {
+  background-color: var(--purple);
+}
+
+.gradbackground {
+  background: var(--sig-gradient);
+  background-color: var(--sig-gradient);
+}
+
+.secpurpbackground {
+  background-color: var(--secondary-purple);
+}
+
+.coverLink {
+  text-decoration: none;
+}
+
+.title {
+  transform: translateX(-30px);
+}
+
+.hash {
+  color: var(--grey);
+  padding-right: 10px;
+}
+
+.coverLink:hover {
+  background: var(--sig-gradient);
+  background-color: var(--sig-gradient);
+  color: var(--white);
+  text-decoration-line: none;
+  padding: 1px;
+}
+
+.square {
+  width: 200px;
+  aspect-ratio: 1/1;
+  margin: 10px;
+  padding: 10px;
+  -moz-border-radius: 15px;
+  border-radius: 15px;
+  vertical-align: bottom;
+}
+
+.squarecontainer {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.gallery {
+  max-width: 100%;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.button {
+  display: block;
+  margin: 0px;
+  padding: 5px 5px;
+  height: 31px;
+  max-width: 160px;
+}
+
+.buttonContainer {
+  display: flex;
+  flex-direcion: row;
+  flex-wrap: wrap;
+}
+
+nav {
+  padding: 10px;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  display: flex;
+  justify-content: right;
+  flex-wrap: wrap
+}
+
+footer {
+  padding: 3%;
+  color: var(--white);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+@media screen and (max-width: 780px) {
+  body {
+    font-size: 14px;
+  }
+
+  .contentWrap {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .title {
+    transform: translateX(-5px);
+  }
+}
