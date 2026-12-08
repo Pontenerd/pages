@@ -197,7 +197,7 @@ pre {
 
 .buttonContainer {
   display: flex;
-  flex-direcion: row;
+  flex-direction: row;
   flex-wrap: wrap;
 }
 
