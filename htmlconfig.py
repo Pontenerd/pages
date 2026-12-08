@@ -53,6 +53,8 @@ FOOTER = """
         <div>
             oliveisa.dog 🏳️‍⚧️🏳️‍🌈 <br>
             <a class="coverLink" href="mailto:owalters83@gmail.com">send me an email!</a>
+            </div>
+            <div>
              <a href="https://github.com/Pontenerd/pages"> source code for the website!</a><br>
         </div>
 

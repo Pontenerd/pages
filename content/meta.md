@@ -1,5 +1,5 @@
 ---
-path: public/about.html
+path: public/meta.html
 ---
 # Who am I?
 ![A photo of me taken on delta 400 shot on a Pentax 6x7](/assets/meeee.jpg)
