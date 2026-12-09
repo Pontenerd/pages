@@ -12,5 +12,5 @@ path: public/contact.html
 #### Instagram!
 **[My personal instagram!](https://www.instagram.com/bloodandolive?exln=MTQ2M20wNmN6anc2Mg==)** I don't post much on here, but you can follow me if you want! it's a private account so I'll have to approve your follow request. 
 
-##### Fedi!!!!
+#### Fedi!!!!
 **[My fedi account!](https://pounced-on.me/@Fern)** My fedi account! I post random bullshit on here, feel free to check it out if you want1

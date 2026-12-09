@@ -37,12 +37,6 @@ h4 {
   font-size: 20px;
 
 }
-h5 {
-  color: var(--darkgreen);
-  font-family: monospace;
-  font-size: 20px;
-
-}
 
 a {
   text-decoration: none;
