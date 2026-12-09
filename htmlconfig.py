@@ -49,7 +49,7 @@ TOPBAR = """
 """
 
 FOOTER = """
-    <div id="foot" class="monospaced">
+    <div id="foot" class=""B612"d">
         <div>
             oliveisa.dog 🏳️‍⚧️🏳️‍🌈 <br>
             <a class="coverLink" href="mailto:olive@oliveisa.dog">send me an email!</a>
