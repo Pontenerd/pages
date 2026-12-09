@@ -12,7 +12,7 @@
 body {
   background: var(--black);
   color: var(--white);
-  font-family: "B612", "Courier New", "B612";
+  font-family: "B612", "Courier New",;
   font-size: 16px;
 }
 
