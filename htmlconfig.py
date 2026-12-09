@@ -41,7 +41,7 @@ TOPBAR = """
       <span>/</span>
       <a href="/blog" class="darkgreen spacedLink">blog</a>
       <span>/</span>
-      <a href="/contact me" class="green spacedLink">contact me</a>
+      <a href="/contact me" class="green spacedLink">contact</a>
             <span>/</span>
       <a href="/meta" class="green spacedLink">about</a>
       
@@ -52,7 +52,7 @@ FOOTER = """
     <div id="foot" class="monospaced">
         <div>
             oliveisa.dog 🏳️‍⚧️🏳️‍🌈 <br>
-            <a class="coverLink" href="mailto:owalters83@gmail.com">send me an email!</a>
+            <a class="coverLink" href="mailto:olive@oliveisa.dog">send me an email!</a>
             </div>
             <div>
              <a href="https://github.com/Pontenerd/pages"> source code for the website!</a><br>
