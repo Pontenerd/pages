@@ -41,7 +41,7 @@ TOPBAR = """
       <span>/</span>
       <a href="/blog" class="darkgreen spacedLink">blog</a>
       <span>/</span>
-      <a href="/contact me" class="green spacedLink">contact</a>
+      <a href="/contact" class="green spacedLink">contact</a>
             <span>/</span>
       <a href="/meta" class="green spacedLink">about</a>
       
