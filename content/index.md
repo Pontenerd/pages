@@ -3,4 +3,4 @@ path: public/index.html
 ---
 
 # Hello!
-My name is Olive, I am (at time of writing) 20 years old, and working in the rail industry! For fun I do photography, martial arts, kissing girls and general hardware hacking! This is just gonna be a website full of random stuff I've gotten up to/a stream of conciousness, so please do not expect quality!
+My name is Olive and this is my website! I'll be posting about my various exploits on my blog, my projects will be on the projects page (and probably also the blog). Some of my work will also be displayed in the gallery section!
