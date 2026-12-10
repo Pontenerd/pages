@@ -16,18 +16,16 @@ TOP = """
 """
 
 HEADERS = """
-    <meta charset="utf-8">
+     <meta charset="utf-8">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://fonts.googleapis.com/css2?family=B612:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xz/fonts@1/serve/cascadia-code.min.css"></noscript>
     <meta name="description" content="personal website for olive">
     <meta property="og:title" content="olive"/>
     <meta name="fediverse:creator" content="@fern@pounced-on.me"/>
     <title>Olive's gay website</title>
     <link rel="stylesheet" href="/style.css"/>
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 """
 
 TOPBAR = """
