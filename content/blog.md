@@ -1,4 +1,6 @@
 ---
 path: public/blog.html
 ---
-# test
+# Behold! My Thoughts!™
+
+Here lies my blog! Random thoughts and stuff go here, don't be expecting anything *good*

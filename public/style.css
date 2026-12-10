@@ -40,7 +40,12 @@ h4 {
 
 a {
   text-decoration: none;
-  font-style: italic;
+  font-style: B612;
+  color: var(--green);
+}
+p {
+  text-decoration: none;
+  font-style: B612;
   color: var(--green);
 }
 
