@@ -180,6 +180,10 @@ def makehtmlfile(infile:Path):
             f.write(pagestring)
             f.close()
         print(f"[HTML]: output at '{outputpath}'")
+    except KeyError as exception:
+        print(f"Error with file {infile}")
+        print("path variable missing in file header")
+        exit(1)
     except FileNotFoundError as exception:
         if DEBUG:
             print(f"[DEBUG]: {exception}")
