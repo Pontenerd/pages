@@ -14,7 +14,7 @@ The photos displayed here are thumbnails, click on em to get the full rez versio
 </div>
 
 <div class="squarecontainer">
-<<a href="assets/gallery/fullrez/photo2.jpg">
+<a href="assets/gallery/fullrez/photo2.jpg">
 <img src="assets/gallery/photo2.jpg" alt="Block of flats in Hamburg">
 </div>
 
