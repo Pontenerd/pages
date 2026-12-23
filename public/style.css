@@ -254,4 +254,12 @@ footer {
   .title {
     transform: translateX(-5px);
   }
+  
+  .photo {
+  margin: 25px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
 }
