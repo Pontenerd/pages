@@ -8,8 +8,8 @@ The photos displayed here are thumbnails, click on em to get the full rez versio
 
 
 <div class="squarecontainer">
-<a href="assets/gallery/photo1.jpg">
-<img src="assets/gallery/fullrez/photo1.jpg" alt="Petplay pride flags shot on Lomo Purple">
+<a href="assets/gallery/fullrez/photo1.jpg">
+<img src="assets/gallery/photo1.jpg" alt="Petplay pride flags shot on Lomo Purple">
 </a>
 </div>
 
