@@ -202,6 +202,7 @@ pre {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
+  padding: 25px;
 }
 
 .gallery {
@@ -255,11 +256,5 @@ footer {
     transform: translateX(-5px);
   }
   
-  .photo {
-  margin: 25px;
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-}
+ }
 
-}
